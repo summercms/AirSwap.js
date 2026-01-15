@@ -108,7 +108,7 @@
     "rlp": "^2.2.2",
     "tcomb-validation": "^3.4.1",
     "uuid4": "^1.1.4",
-    "validator": "^10.11.0",
+    "validator": "^13.15.22",
     "walletlink": "^1.0.0",
     "web3": "^1.2.7"
   },
